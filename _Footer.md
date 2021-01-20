@@ -1,0 +1,1 @@
+Copyright © [子勰](http://blog.bihe0832.com/) All Rights Reserved
