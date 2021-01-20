@@ -8,7 +8,7 @@
 
 * 使用方法
 * 组件列表
-    * [基础组件](doc/liblist.md)
+    * [基础组件](https://github.com/bihe0832/AndroidAppFactory/wiki/%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E9%9B%86)
     * [公共组件](https://github.com/bihe0832/AndroidAppFactory/wiki/%E5%85%AC%E5%85%B1%E7%BB%84%E4%BB%B6%E9%9B%86)
 
 ### AAF开发
