@@ -7,11 +7,8 @@
 ### AAF使用
 
 * 使用方法
-
 * 组件列表
-
     * [基础组件](doc/liblist.md)
-
     * [公共组件](doc/commlist.md)
 
 ## AAF开发
